@@ -39,11 +39,6 @@ Client (Next.js) ──HTTP──▶ api (FastAPI) ──▶ postgres (pgvector 
 
 1. Clone the repository:
 
-   ```bash
-   git clone <repo>
-   cd outmarket-case-study
-   ```
-
 2. Configure the backend environment:
 
    ```bash
