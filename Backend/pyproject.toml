@@ -1,0 +1,44 @@
+[project]
+name = "queryboard-backend"
+version = "0.1.0"
+description = "Document QueryBoard backend"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "alembic",
+    "celery[redis]",
+    "fastapi",
+    "langchain-community",
+    "langchain-core",
+    "langchain-openai",
+    "langchain-text-splitters",
+    "nltk",
+    "pgvector",
+    "psycopg[binary]",
+    "pydantic",
+    "pydantic-settings",
+    "pypdf",
+    "python-docx>=1.2.0",
+    "python-multipart",
+    "python-pptx>=1.0.2",
+    "redis",
+    "sqlalchemy",
+    "uvicorn[standard]",
+]
+
+[dependency-groups]
+dev = [
+    "httpx",
+    "pytest",
+    "reportlab>=5.1.0",
+    "testcontainers",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]

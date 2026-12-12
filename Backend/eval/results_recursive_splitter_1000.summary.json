@@ -1,0 +1,80 @@
+{
+  "workspace_id": "73190cdb-b0c7-4db3-9f74-a4738c865ae2",
+  "dataset_size": 28,
+  "evaluated": 28,
+  "errors": 0,
+  "correctness_mode": "both",
+  "route": {
+    "accuracy": 1.0,
+    "counts": {
+      "query": 26,
+      "chitchat": 1,
+      "unsafe": 1
+    }
+  },
+  "cosine": {
+    "threshold": 0.85,
+    "pass_rate": 0.1071,
+    "count": 28,
+    "mean": 0.7439,
+    "median": 0.7702,
+    "p50": 0.7702,
+    "p95": 0.8897,
+    "max": 1.0
+  },
+  "judge": {
+    "count": 28,
+    "correct_rate": 0.5714,
+    "lenient_rate": 0.9286,
+    "mean_score": 0.7857,
+    "verdicts": {
+      "partial": 10,
+      "correct": 16,
+      "incorrect": 2
+    }
+  },
+  "latency_ms": {
+    "total": {
+      "count": 28,
+      "mean": 3716.8836,
+      "median": 3185.245,
+      "p50": 3185.245,
+      "p95": 6052.4385,
+      "max": 15106.98
+    },
+    "stages": {
+      "router": {
+        "count": 28,
+        "mean": 897.5489,
+        "median": 809.4,
+        "p50": 809.4,
+        "p95": 1380.2535,
+        "max": 2094.96
+      },
+      "rewrite": {
+        "count": 0,
+        "mean": null,
+        "median": null,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "retrieval": {
+        "count": 26,
+        "mean": 1006.7881,
+        "median": 410.19,
+        "p50": 410.19,
+        "p95": 3255.4275,
+        "max": 9964.05
+      },
+      "answer": {
+        "count": 25,
+        "mean": 2085.8576,
+        "median": 1944.85,
+        "p50": 1944.85,
+        "p95": 2995.75,
+        "max": 3070.06
+      }
+    }
+  }
+}
